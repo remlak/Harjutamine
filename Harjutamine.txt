@@ -1,0 +1,2 @@
+GitHub on veebipõhine platvorm, mis on mõeldud koodi haldamiseks, jagamiseks ja koostööks tarkvaraarenduses.
+GitHubi peamiselt kasutavad tarkvaraarendajad, programmeerijad, ettevõtted ja õpilased.
