@@ -1,2 +1,6 @@
 GitHub on veebipõhine platvorm, mis on mõeldud koodi haldamiseks, jagamiseks ja koostööks tarkvaraarenduses.
 GitHubi peamiselt kasutavad tarkvaraarendajad, programmeerijad, ettevõtted ja õpilased.
+GitHubi saab peamiselt kasutada läbi interneti ühenduse. Ligipääsu saan ise kasutades konto mille lõin kasutades kooli e-maili.
+GitHub Inc. asutati 2008. aastal.
+Asutajad olid Tom Preston-Werner, Chris Wanstrath, PJ Hyett ja Scott Chacon.
+GitHubi teenus tehti avalikkusele kättesaadavaks aprillis 2008.
